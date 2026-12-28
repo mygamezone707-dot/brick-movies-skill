@@ -57,3 +57,11 @@ The first run downloads the voice files. No graphics card is needed, but drawing
 ## Not official
 
 This is a fan-made project. LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize or endorse it. The characters and sets here are original.
+
+## License
+
+[MIT](LICENSE). Use it, change it and share it, and keep the copyright line.
+
+## Show what you made
+
+Made a brick movie with this? Open an issue with a link to it. The best ones can go on this page.
