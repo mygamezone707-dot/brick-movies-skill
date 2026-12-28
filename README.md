@@ -2,6 +2,10 @@
 
 Make 3D toy-brick stop-motion videos by asking Claude for one. It writes the story, gives the characters voices, draws every frame in Blender, and adds music, sound effects and captions. You get an MP4.
 
+<p align="center"><img src="demo.gif" width="300" alt="A brick character pulls the red brick and everything falls apart"></p>
+
+*This is the example in `examples/short_loop.py`.*
+
 ## What it can make
 
 - **Shorts:** vertical, 10 to 60 seconds, with big hook text and endings that can loop
