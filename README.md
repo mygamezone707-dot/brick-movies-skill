@@ -12,10 +12,19 @@ Make 3D toy-brick stop-motion videos by asking Claude for one. It writes the sto
 
 ## Install
 
-1. Zip the `brick-movies` folder, so that the folder itself is inside the zip.
-2. In Claude, open the Skills settings and upload the zip.
+**Claude Code**, one command (needs Node.js):
 
-For Claude Code, copy the folder to `~/.claude/skills/brick-movies` instead.
+```bash
+npx skills add mygamezone707-dot/brick-movies-skill
+```
+
+Or copy the `brick-movies` folder to `~/.claude/skills/brick-movies`.
+
+**Claude app:**
+
+1. Press the green **Code** button on this page, choose **Download ZIP**, and unzip it.
+2. Zip just the `brick-movies` folder from inside it.
+3. In Claude, open the Skills settings and upload that zip.
 
 ## Use it
 
